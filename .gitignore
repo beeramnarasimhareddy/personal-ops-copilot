@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment & Secrets (NEVER commit API keys!)
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Mobile native builds
+mobile/android/app/build/
+mobile/ios/Pods/
+mobile/ios/build/
